@@ -1,16 +1,9 @@
-# s_track
+# S-Track
 
-A new Flutter project.
+**Type:** Student project · Flutter campus app
 
-## Getting Started
+A campus app prototype for student and staff workflows. The source includes onboarding, role-specific sign-in screens, profile views and a PDF view.
 
-This project is a starting point for a Flutter application.
+## Where to start
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Start with [lib/main.dart](lib/main.dart) and [pubspec.yaml](pubspec.yaml). Some flows use Firebase configuration. No production campus deployment is claimed.
