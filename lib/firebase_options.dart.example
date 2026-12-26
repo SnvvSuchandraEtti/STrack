@@ -1,0 +1,9 @@
+// Example Firebase configuration template — DO NOT commit real keys.
+// Run `flutterfire configure` locally to generate a real `firebase_options.dart`.
+
+class DefaultFirebaseOptionsExample {
+  static const String apiKey = 'YOUR_FIREBASE_API_KEY';
+  static const String appId = 'YOUR_FIREBASE_APP_ID';
+  static const String messagingSenderId = 'YOUR_MESSAGING_SENDER_ID';
+  static const String projectId = 'YOUR_FIREBASE_PROJECT_ID';
+}

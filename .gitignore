@@ -1,0 +1,12 @@
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.env
+.env.*
+!.env.example
+android/local.properties
+ios/Flutter/ephemeral/
+.DS_Store
+Thumbs.db
