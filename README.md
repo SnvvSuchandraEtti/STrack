@@ -30,6 +30,14 @@ A clean, offline-first academic companion prototype built in Flutter Web & Mobil
 
 ## Tech used
 
+```mermaid
+flowchart LR
+    Shell["Dual-Portal Shell\n(Student View ↔ Staff View)"] --> Store["STrackStore (Provider)\nAttendance · Vault · Timetable · Notices"]
+    Store --> Prefs[("shared_preferences\n(local persistence)")]
+    Vault["12 NPTEL IoT PDFs"] --> Launcher["url_launcher\n(Google Drive)"]
+    Staff["Staff Roll-Call & Notice Form"] --> Store
+```
+
 - Flutter 3.44+ / Dart 3.12+ (Material 3)
 - `provider` (state management), `shared_preferences` (local storage), `url_launcher` (external Drive links), `intl` (calendar formatting), `cupertino_icons`
 - Custom `CustomPainter` radial attendance gauge
