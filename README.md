@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="screenshots/hero-banner.svg" alt="STrack — Student &amp; Faculty Academic Suite" width="100%" />
+</p>
+
 # STrack — Student & Faculty Academic Suite (`STrack`)
 
 **Type:** Flutter app — dual-portal student attendance, study vault, timetable & faculty roll-call suite
